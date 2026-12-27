@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there!
+i'm yeahyeayes AKA paint.ini(or paint) , 
+## I do stuff related to:
+- Physics
+- Python projects
+- Luau
 
-<!--
-**yeahyeayes/yeahyeayes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Im currently maintaining : 
+- PhysicsSimulationer
+- BASICINESS - (roblox related)
+- Globaltree - (roblox related)
+- Randomizeationer - (roblox related)
 
-Here are some ideas to get you started:
+And much more!!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My humble beginnings 
+I started out as a beginner to computer logic in general back in early 2025/late 2024 learning python & luau , 
+Since then ive become an expert in python and an intermediate in luau , and im currently focusing on c# and c++
+(also javascript)
+im now here with a probably massive project (physics simulationer) and 3 ideas i made in roblox to mess around and learn! :D
