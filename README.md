@@ -21,5 +21,5 @@ I'm now here with a probably massive project (*PhysicsSimulationer*) and 3 ideas
 
 ## Find me! , Contact me!
 - [Strawpage](https://spamtonneoneo.straw.page/)
-- [Email](Yeahyeayes@proton.me)
+- [Email](mailto:Yeahyeayes@proton.me)
 - [Roblox](https://www.roblox.com/users/4999043485/profile)
