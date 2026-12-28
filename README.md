@@ -1,5 +1,5 @@
 # Hi there!
-I'm **yeahyeayes**, AKA `paint.ini` (or just **Paint**).
+I'm **yeahyeayes**, AKA `paint.ini` (or **Paint**).
 
 ## I do stuff related to:
 - Physics
